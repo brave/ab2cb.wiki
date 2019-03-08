@@ -1,1 +1,1 @@
-Welcome to the ab2cb wiki!!
+Welcome to the ab2cb wiki!
